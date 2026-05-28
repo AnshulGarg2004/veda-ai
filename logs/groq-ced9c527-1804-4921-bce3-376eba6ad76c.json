@@ -1,0 +1,44 @@
+{
+  "attempt": 1,
+  "model": "llama-3.3-70b-versatile",
+  "meta": {
+    "jobId": "29",
+    "assignmentId": "ced9c527-1804-4921-bce3-376eba6ad76c",
+    "model": "llama-3.3-70b-versatile",
+    "url": "https://api.groq.com/openai/v1"
+  },
+  "response": {
+    "id": "chatcmpl-e260a781-e944-43bc-a61d-f5b348fa9c71",
+    "object": "chat.completion",
+    "created": 1779889781,
+    "model": "llama-3.3-70b-versatile",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"title\":\"E2E Test Assignment 2\",\n   \"subject\":\"Physics\",\n   \"className\":\"9th\",\n   \"dueDate\":\"2026-06-01\",\n   \"sections\":[\n      {\n         \"sectionName\":\"Multiple Choice Questions\",\n         \"questions\":[\n            {\n               \"questionId\":1,\n               \"questionText\":\"What is the unit of force in the SI system?\",\n               \"options\":[\n                  \"Newton\",\n                  \"Joule\",\n                  \"Pascal\",\n                  \"Watt\"\n               ],\n               \"difficulty\":\"Easy\",\n               \"marks\":2,\n               \"answerKey\":\"A\"\n            },\n            {\n               \"questionId\":2,\n               \"questionText\":\"Which of the following is a scalar quantity?\",\n               \"options\":[\n                  \"Velocity\",\n                  \"Speed\",\n                  \"Acceleration\",\n                  \"Force\"\n               ],\n               \"difficulty\":\"Medium\",\n               \"marks\":2,\n               \"answerKey\":\"B\"\n            },\n            {\n               \"questionId\":3,\n               \"questionText\":\"What is the process by which an object's velocity increases as it moves closer to a source of gravitational pull?\",\n               \"options\":[\n                  \"Gravity\",\n                  \"Friction\",\n                  \"Normal Force\",\n                  \"Acceleration Due to Gravity\"\n               ],\n               \"difficulty\":\"Hard\",\n               \"marks\":2,\n               \"answerKey\":\"D\"\n            }\n         ]\n      },\n      {\n         \"sectionName\":\"Short Questions\",\n         \"questions\":[\n            {\n               \"questionId\":4,\n               \"questionText\":\"Explain the concept of inertia and provide an example.\",\n               \"difficulty\":\"Medium\",\n               \"marks\":5,\n               \"answerKey\":\"Inertia is the tendency of an object to resist changes in its motion. For example, a person sitting in a moving car will continue to move forward unless acted upon by an external force, such as the car's brakes.\"\n            },\n            {\n               \"questionId\":5,\n               \"questionText\":\"Describe the difference between speed and velocity, and provide an example of each.\",\n               \"difficulty\":\"Hard\",\n               \"marks\":5,\n               \"answerKey\":\"Speed is a scalar quantity that refers to how fast an object is moving, while velocity is a vector quantity that refers to an object's speed and direction. For example, a car traveling at 60 km/h has a speed of 60 km/h, but its velocity would be 60 km/h north if it is traveling north.\"\n            }\n         ]\n      }\n   ]\n}"
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.161463701,
+      "prompt_tokens": 185,
+      "prompt_time": 0.017485292,
+      "completion_tokens": 514,
+      "completion_time": 1.164925288,
+      "total_tokens": 699,
+      "total_time": 1.18241058
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_45180df409",
+    "x_groq": {
+      "id": "req_01ksmv5dqhf7qaen7bbqces83c",
+      "seed": 2079117612
+    },
+    "service_tier": "on_demand"
+  },
+  "extractedText": "{\n  \"title\":\"E2E Test Assignment 2\",\n   \"subject\":\"Physics\",\n   \"className\":\"9th\",\n   \"dueDate\":\"2026-06-01\",\n   \"sections\":[\n      {\n         \"sectionName\":\"Multiple Choice Questions\",\n         \"questions\":[\n            {\n               \"questionId\":1,\n               \"questionText\":\"What is the unit of force in the SI system?\",\n               \"options\":[\n                  \"Newton\",\n                  \"Joule\",\n                  \"Pascal\",\n                  \"Watt\"\n               ],\n               \"difficulty\":\"Easy\",\n               \"marks\":2,\n               \"answerKey\":\"A\"\n            },\n            {\n               \"questionId\":2,\n               \"questionText\":\"Which of the following is a scalar quantity?\",\n               \"options\":[\n                  \"Velocity\",\n                  \"Speed\",\n                  \"Acceleration\",\n                  \"Force\"\n               ],\n               \"difficulty\":\"Medium\",\n               \"marks\":2,\n               \"answerKey\":\"B\"\n            },\n            {\n               \"questionId\":3,\n               \"questionText\":\"What is the process by which an object's velocity increases as it moves closer to a source of gravitational pull?\",\n               \"options\":[\n                  \"Gravity\",\n                  \"Friction\",\n                  \"Normal Force\",\n                  \"Acceleration Due to Gravity\"\n               ],\n               \"difficulty\":\"Hard\",\n               \"marks\":2,\n               \"answerKey\":\"D\"\n            }\n         ]\n      },\n      {\n         \"sectionName\":\"Short Questions\",\n         \"questions\":[\n            {\n               \"questionId\":4,\n               \"questionText\":\"Explain the concept of inertia and provide an example.\",\n               \"difficulty\":\"Medium\",\n               \"marks\":5,\n               \"answerKey\":\"Inertia is the tendency of an object to resist changes in its motion. For example, a person sitting in a moving car will continue to move forward unless acted upon by an external force, such as the car's brakes.\"\n            },\n            {\n               \"questionId\":5,\n               \"questionText\":\"Describe the difference between speed and velocity, and provide an example of each.\",\n               \"difficulty\":\"Hard\",\n               \"marks\":5,\n               \"answerKey\":\"Speed is a scalar quantity that refers to how fast an object is moving, while velocity is a vector quantity that refers to an object's speed and direction. For example, a car traveling at 60 km/h has a speed of 60 km/h, but its velocity would be 60 km/h north if it is traveling north.\"\n            }\n         ]\n      }\n   ]\n}"
+}

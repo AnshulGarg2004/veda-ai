@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://localhost:3000
+Vary: Origin
+Content-Type: application/pdf
+Content-Disposition: attachment; filename="ingestion-test.pdf"
+Content-Length: 2218
+ETag: W/"8aa-f5uxvqt+TREwoZbhNWqkKEogSEg"
+Date: Wed, 27 May 2026 09:34:22 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+

@@ -1,0 +1,13 @@
+{
+  "attempt": 1,
+  "model": "grok-1",
+  "error": "Groq request failed: 404 {\"error\":{\"message\":\"The model `grok-1` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
+  "status": 404,
+  "body": "{\"error\":{\"message\":\"The model `grok-1` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
+  "meta": {
+    "jobId": "36",
+    "assignmentId": "6a17e9845803db6bab09f9e3",
+    "model": "grok-1",
+    "url": "https://api.groq.com/openai/v1"
+  }
+}

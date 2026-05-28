@@ -1,0 +1,10 @@
+{
+  "attempt": 3,
+  "error": "fetch failed",
+  "meta": {
+    "jobId": "25",
+    "assignmentId": "6a16ca3d37bcd7eaf7e93ea4",
+    "model": "grok-1",
+    "url": "https://api.groq.ai/v1"
+  }
+}
